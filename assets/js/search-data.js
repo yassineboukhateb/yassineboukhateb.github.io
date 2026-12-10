@@ -48,8 +48,8 @@ ninja.data = [{
           section: "News",},{id: "news-i-attended-the-functional-inequalities-and-applications-research-school-at-cirm-marseille-from-november-16-to-20-2026",
           title: 'I attended the Functional inequalities and applications research school at CIRM, Marseille, from...',
           description: "",
-          section: "News",},{id: "news-i-will-attend-the-mathematical-statistics-in-the-age-of-generative-ai-conference-at-cirm-marseille-from-december-14-to-18-2026",
-          title: 'I will attend the Mathematical statistics in the age of generative AI conference...',
+          section: "News",},{id: "news-i-will-present-a-poster-at-the-mathematical-statistics-in-the-age-of-generative-ai-conference-at-cirm-marseille-from-december-14-to-18-2026",
+          title: 'I will present a poster at the Mathematical statistics in the age of...',
           description: "",
           section: "News",},{
         id: 'social-scholar',
