@@ -33,8 +33,6 @@ Tutorial groups usually have about **25 students**.
 
 - **Differential and Integral Calculus** — undergraduate course.
 
-  Lecture notes coming soon.
-
 **Tutorial sessions**
 
 - **Accelerated Probability** — graduate course.
