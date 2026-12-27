@@ -7,7 +7,7 @@ banner:
   alt: A boat on calm water beneath an overcast sky
 subtitle: >
   <strong>Ph.D. student in statistics</strong> at
-  <a href="https://crest.science/">CREST</a> -
+  <a href="https://www.ensae.fr/recherche/centre-de-recherche-en-economie-et-statistique-crest">CREST</a> -
   <a href="https://www.ensae.fr/">ENSAE</a>,
   <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>
 
@@ -37,7 +37,7 @@ latest_posts:
 
 **Research:** I work at the intersection of probability, statistics, and geometry. I'm particularly interested in how the ambient geometry of a space affects statistical estimation and concentration phenomena. ([Google Scholar](https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}))
 
-**Background:** I am a Ph.D. student working with [Victor-Emmanuel Brunel](https://vebrunel.wordpress.com/) and [Austin J. Stromme](https://austinjstromme.github.io). Prior to that, I completed a master's degree in [probability and statistics](https://www.imo.universite-paris-saclay.fr/fr/etudiants/masters/mathematiques-et-applications/m2/mathematiques-de-laleatoire/) at [Institut des Mathématiques d'Orsay](https://www.imo.universite-paris-saclay.fr/fr/), Université Paris-Saclay, in parallel with my studies at ENSAE. During my master's thesis, I worked with [Damien Garreau](https://sites.google.com/view/damien-garreau/home) ([JMU Würzburg](https://www.uni-wuerzburg.de/)) and [Eddie Aamari](https://www.math.ens.psl.eu/~eaamari/) ([ENS Paris](https://www.math.ens.psl.eu/)) at [CAIDAS](https://www.caidas.uni-wuerzburg.de/) in Würzburg, Germany.
+**Background:** I am a Ph.D. student working with [Victor-Emmanuel Brunel](https://vebrunel.wordpress.com/) and [Austin J. Stromme](https://austinjstromme.github.io). Prior to that, I completed a master's degree in [probability and statistics](https://www.universite-paris-saclay.fr/formation/master/mathematiques-et-applications/m2-mathematiques-de-laleatoire) at Institut des Mathématiques d'Orsay, [Université Paris-Saclay](https://www.universite-paris-saclay.fr/), in parallel with my studies at ENSAE. During my master's thesis, I worked with [Damien Garreau](https://sites.google.com/view/damien-garreau/home) ([JMU Würzburg](https://www.uni-wuerzburg.de/)) and [Eddie Aamari](https://www.math.ens.psl.eu/~eaamari/) ([ENS Paris](https://www.math.ens.psl.eu/)) at [CAIDAS](https://www.caidas.uni-wuerzburg.de/) in Würzburg, Germany.
 
 </div>
 

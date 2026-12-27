@@ -149,6 +149,9 @@ collections:
 # Jekyll settings
 # -----------------------------------------------------------------------------
 
+# Upcoming event announcements must have working standalone pages before their dates.
+future: true
+
 # Markdown and syntax highlight
 markdown: kramdown
 highlighter: rouge
