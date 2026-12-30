@@ -45,7 +45,7 @@ latest_posts:
 
 **Seminar:** I am co-organizer of the [CREST Statistics PhD Seminar](https://crest-statistics-phd-seminar.github.io) at ENSAE.
 
-**Email:** yassine [dot] boukhateb [at] ensae [dot] fr
+**Email:** [yassine.boukhateb@ensae.fr](mailto:yassine.boukhateb@ensae.fr)
 
 **Address:** Office 3032, ENSAE/CREST, 5 Av. Henry Le Chatelier, 91120 Palaiseau
 
